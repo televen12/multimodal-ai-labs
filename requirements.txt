@@ -1,0 +1,5 @@
+numpy>=1.26,<3
+onnxruntime==1.24.4
+tokenizers==0.22.2
+Pillow>=10.3,<14
+pypdfium2>=4.30,<6
